@@ -37,7 +37,7 @@ dependencies = [
     "requests==2.34.2",
     "requests-oauthlib==2.0.0",
     "soxr==1.2.0",
-    "starlette==1.10.0",
+    "starlette==1.11.2",
     "typing-extensions==4.16.0",
     "typing-inspection==0.4.5",
     "urllib3==2.8.0",
